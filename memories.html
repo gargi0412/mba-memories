@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+<title>Our MBA Memories</title>
+
+<style>
+body{
+background:black;
+color:white;
+font-family:Georgia;
+text-align:center;
+padding-top:100px;
+}
+
+button{
+padding:15px 30px;
+font-size:20px;
+background:#ff4d6d;
+border:none;
+color:white;
+border-radius:10px;
+cursor:pointer;
+}
+
+#poem{
+display:none;
+margin-top:50px;
+font-size:22px;
+line-height:40px;
+width:60%;
+margin-left:auto;
+margin-right:auto;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Our MBA Journey ❤️</h1>
+
+<button onclick="startSurprise()">Click for a Surprise</button>
+
+<br><br>
+
+<audio id="song" controls>
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<div id="poem">
+
+<p>
+Poetic are the days that slipped away between lectures and laughter,<br><br>
+where bunked classes turned into stories we’ll tell for a lifetime.<br><br>
+Between cups of chai and endless last-bench chaos,<br><br>
+we unknowingly built a little world of our own.<br><br>
+I came here thinking I was chasing a degree,<br><br>
+but somewhere between those laughs… I found people who felt like home.<br><br>
+And when years pass and life pulls us in different directions,<br><br>
+these memories will still whisper — once, we were this happy together.
+</p>
+
+</div>
+
+<script>
+
+function startSurprise() {
+
+document.getElementById("poem").style.display = "block";
+
+var audio = document.getElementById("song");
+audio.play();
+
+}
+
+</script>
+
+</body>
+
+</html>
